@@ -1,0 +1,9 @@
+Benim adım Hüsna. Türkiye'de yaşıyorum. Yazılım geliştirici, teknoloji meraklısı ve kariyerini yapay zekâ mühendisliği yönünde geliştirmeyi hedefleyen biriyim.
+
+Aslen Beslenme ve Diyetetik mezunuyum. Kariyerime farklı alanlarda başladıktan sonra yazılım dünyasına geçiş yaptım. Yaklaşık 3 yıldır profesyonel olarak yazılım geliştiriyorum. Özellikle React, Next.js ve TypeScript ile frontend geliştirme konusunda deneyimliyim. Bunun yanında Node.js, Express.js, MongoDB ve REST API gibi backend teknolojileriyle de çalışıyorum.
+
+Son dönemde AI-Augmented Development yaklaşımını benimsiyorum. Codex ve benzeri yapay zekâ araçlarını yazılım geliştirme, kod iyileştirme ve hata ayıklama süreçlerinde aktif olarak kullanıyorum. Şimdi bu deneyimimi bir adım ileri taşıyarak LLM'ler, Agentic AI, RAG sistemleri ve AI Engineering alanlarında kendimi geliştirmek istiyorum.
+
+Yeni teknolojiler öğrenmeyi, gerçek problemleri çözmeyi ve fikirleri çalışan ürünlere dönüştürmeyi seviyorum. Erasmus kapsamında Polonya'da bir dönem eğitim aldım; farklı kültürleri tanımak ve uluslararası ortamlarda bulunmak benim için değerli bir deneyimdi.
+
+Yemek konusunda seçici değilim; yeni lezzetler denemeyi ve farklı mutfakları keşfetmeyi severim. Boş zamanlarımda teknolojiyle ilgilenmek, yeni şeyler öğrenmek ve Pilates yapmak hoşuma gidiyor.
